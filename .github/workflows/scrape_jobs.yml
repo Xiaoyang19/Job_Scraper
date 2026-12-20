@@ -8,10 +8,6 @@ on:
         required: false
         type: boolean
         default: false
-
-concurrency:
-  group: job-scraper-commit-push
-  cancel-in-progress: false
   
 # Ctrl + /
 # on:
