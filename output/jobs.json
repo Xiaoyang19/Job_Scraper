@@ -1,509 +1,212 @@
 {
-  "scraped_at": "2026-12-20 22:29 UTC",
-  "total": 128,
-  "new_count": 124,
+  "scraped_at": "2026-12-28 11:01 UTC",
+  "total": 99,
+  "new_count": 99,
   "jobs": [
+    {
+      "company": "TikTok",
+      "title": "Business Analyst - TikTok Local Services",
+      "location": "New York, United States",
+      "url": "https://www.linkedin.com/jobs/view/4505552051/",
+      "date_posted": "2026-12-28",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
     {
       "company": "Capital One",
       "title": "Senior Data Analyst - Emerging Payments & AirKey",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4488734147/",
-      "date_posted": "2026-12-20",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4483327704/",
+      "date_posted": "2026-12-27",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "DoorDash",
-      "title": "Data Scientist / Senior Data Scientist",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/3987284167/",
-      "date_posted": "2026-12-20",
+      "title": "Senior Data Scientist, Brand Analytics",
+      "location": "Austin, TX",
+      "url": "https://www.linkedin.com/jobs/view/4489321064/",
+      "date_posted": "2026-12-27",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Google",
-      "title": "Product Data Scientist, YouTube Search and Viewer AI",
-      "location": "San Bruno, CA",
-      "url": "https://www.linkedin.com/jobs/view/4479355190/",
-      "date_posted": "2026-12-20",
+      "company": "Brex",
+      "title": "Data Scientist II, Applied ML",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4474541246/",
+      "date_posted": "2026-12-27",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Block",
-      "title": "Senior Analytics Engineer, AI & DX Analytics",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4471815087/",
-      "date_posted": "2026-12-20",
+      "company": "Amazon",
+      "title": "Data Scientist, Amazon Private Brands, PBI Selection Guidance",
+      "location": "San Diego, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506658343/",
+      "date_posted": "2026-12-27",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Jefferies",
-      "title": "Data Scientist – Equity Research",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4470991185/",
-      "date_posted": "2026-12-20",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "SMBC Group",
-      "title": "HR Analytics Consultant",
-      "location": "Charlotte, NC",
-      "url": "https://www.linkedin.com/jobs/view/4488709516/",
-      "date_posted": "2026-12-20",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Data Scientist, Product Analytics, XBOX Growth",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4482473706/",
-      "date_posted": "2026-12-20",
+      "company": "LinkedIn",
+      "title": "Senior Associate, Sales Analytics",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506642738/",
+      "date_posted": "2026-12-27",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Sony Interactive Entertainment",
-      "title": "Senior Product Analyst",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4413370337/",
-      "date_posted": "2026-12-20",
+      "title": "Audience Business Analyst",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4481000620/",
+      "date_posted": "2026-12-27",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Reddit, Inc.",
-      "title": "Senior Data Scientist - Consumer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4453659171/",
-      "date_posted": "2026-12-20",
+      "company": "Plaid",
+      "title": "Senior Data Scientist - Embedded Insights",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4465884835/",
+      "date_posted": "2026-12-27",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Senior Data Scientist - M365 Copilot, Agents & Platform - Turing Team",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4481572578/",
+      "date_posted": "2026-12-27",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Tempus AI",
+      "title": "Data Scientist II, Outcomes Research",
+      "location": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4473804569/",
+      "date_posted": "2026-12-27",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Snowflake",
+      "title": "Senior Data Scientist - Product",
+      "location": "Bellevue, WA",
+      "url": "https://www.linkedin.com/jobs/view/4266589959/",
+      "date_posted": "2026-12-27",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Lyft",
+      "title": "Data Scientist, Algorithms - Dynamic Pricing",
+      "location": "San Francisco County, CA",
+      "url": "https://www.linkedin.com/jobs/view/4474556180/",
+      "date_posted": "2026-12-27",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Capital One",
+      "title": "Senior Data Analyst - Analytics & Transformation",
+      "location": "McLean, VA",
+      "url": "https://www.linkedin.com/jobs/view/4456716794/",
+      "date_posted": "2026-12-26",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Esri",
+      "title": "Reporting Analyst",
+      "location": "Redlands, CA",
+      "url": "https://www.linkedin.com/jobs/view/4456736712/",
+      "date_posted": "2026-12-26",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Roblox",
+      "title": "Senior Data Analyst, Moderation Operations",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4489504757/",
+      "date_posted": "2026-12-26",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Sentara Health",
-      "title": "Enterprise Analytics Consultant - Remote",
-      "location": "Norfolk, VA",
-      "url": "https://www.linkedin.com/jobs/view/4479642385/",
-      "date_posted": "2026-12-20",
+      "title": "Enterprise Analytics Consultant",
+      "location": "Virginia, United States",
+      "url": "https://www.linkedin.com/jobs/view/4489242983/",
+      "date_posted": "2026-12-26",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Capital One",
-      "title": "Senior Data Analyst - Commercial Deposit Analytics",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4504368127/",
-      "date_posted": "2026-12-19",
+      "company": "Robinhood",
+      "title": "Senior Data Scientist, Experimentation",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4489321051/",
+      "date_posted": "2026-12-26",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Capital One",
-      "title": "Sr. Business Analyst, Credit & Sales Intelligence",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504358579/",
-      "date_posted": "2026-12-19",
+      "company": "Lyft",
+      "title": "Data Scientist, Algorithms - Pricing - Rider Engagement",
+      "location": "San Francisco County, CA",
+      "url": "https://www.linkedin.com/jobs/view/4482742243/",
+      "date_posted": "2026-12-26",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Amazon",
-      "title": "Senior Business Intelligence Engineer, Supply Chain Execution",
-      "location": "Bellevue, WA",
-      "url": "https://www.linkedin.com/jobs/view/4504189705/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Sr. Business Analyst, AI Underwriting Infrastructure",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504348992/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Sr. Business Analyst, Commercial Real Estate",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4480393375/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Broadridge",
-      "title": "Sr. Proxy Campaign Business Analyst (Hybrid - Edgewood, NY or Boston, MA)",
-      "location": "Edgewood, NY",
-      "url": "https://www.linkedin.com/jobs/view/4471801468/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Toast",
-      "title": "Product Analyst",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4504195433/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Toast",
-      "title": "Senior Product Analyst",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4504301241/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Okta",
-      "title": "Senior Product Analyst - Workday Expense",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4398254637/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Toast",
-      "title": "Senior Analytics Engineer, Product Analytics",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4504193514/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Plaid",
-      "title": "Senior Analytics Engineer",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4480522561/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "UnitedHealthcare",
-      "title": "Data Analyst I - UHC COVE Provider Experience",
-      "location": "Minnetonka, MN",
-      "url": "https://www.linkedin.com/jobs/view/4503339556/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "UnitedHealthcare",
-      "title": "Senior Data Analyst, Clinical Program Evaluation and Data Science - Hopkins, MN",
-      "location": "Eden Prairie, MN",
-      "url": "https://www.linkedin.com/jobs/view/4504392046/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "UnitedHealthcare",
-      "title": "Sr. Marketing Data Analyst - Remote",
-      "location": "Minnetonka, MN",
-      "url": "https://www.linkedin.com/jobs/view/4504348363/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "UnitedHealthcare",
-      "title": "Sr Product Analyst - Office-Based- Minnetonka, MN",
-      "location": "Minnetonka, MN",
-      "url": "https://www.linkedin.com/jobs/view/4504347441/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "UnitedHealthcare",
-      "title": "Senior Data Scientist - Remote",
-      "location": "Minnetonka, MN",
-      "url": "https://www.linkedin.com/jobs/view/4504386245/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Data Analyst - Enterprise Services",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4504161896/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Business Analyst - Operations Performance & Analytics",
-      "location": "Richmond, VA",
-      "url": "https://www.linkedin.com/jobs/view/4487783551/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Sr. Business Analyst - People Strategy & Analytics",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4487773909/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Sr. Business Analyst- Business Cards and Payments",
-      "location": "Richmond, VA",
-      "url": "https://www.linkedin.com/jobs/view/4504115614/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Sr. Business Intelligence Engineer, Sort Tech",
-      "location": "Tempe, AZ",
-      "url": "https://www.linkedin.com/jobs/view/4503903594/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Google",
-      "title": "Business Data Scientist, Growth and Opportunity Marketing",
-      "location": "New York, United States",
-      "url": "https://www.linkedin.com/jobs/view/4486906568/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Data Scientist, Web Security",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4502544442/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Esri",
-      "title": "Sr. Business Analyst - Marketing/Sales",
-      "location": "Riverside, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504149343/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Google",
-      "title": "Research Data Scientist, Ads Metrics",
-      "location": "New York, United States",
-      "url": "https://www.linkedin.com/jobs/view/4502922540/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Esri",
-      "title": "Sr. Business Analyst - Integrations",
-      "location": "Riverside, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504139715/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Associate, Data Scientist -  Alternative Data Strategy",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4504131048/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Business Analyst - Credit Reporting & Performance",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4453118946/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Quantitative Analyst - Global Finance",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4471486357/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "AppFolio",
-      "title": "Sr. Data Scientist",
-      "location": "Goleta, CA",
-      "url": "https://www.linkedin.com/jobs/view/4487565893/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "CVS Health",
-      "title": "Senior Data Scientist - Pricing Optimization",
+      "company": "Motorola Solutions",
+      "title": "Category Analyst",
       "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504154226/",
-      "date_posted": "2026-12-18",
+      "url": "https://www.linkedin.com/jobs/view/4473941542/",
+      "date_posted": "2026-12-26",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Kaiser Permanente",
-      "title": "Data Reporting and Analytics Consultant III  - Risk Adjustment, Medicare/Medicaid/ACA",
-      "location": "Pasadena, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502929503/",
-      "date_posted": "2026-12-18",
+      "company": "Robinhood",
+      "title": "Senior Data Scientist, Product",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4479467300/",
+      "date_posted": "2026-12-26",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Kaiser Permanente",
-      "title": "Data Reporting and Analytics Consultant IV - Risk Adjustment",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502934362/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Technical Product Analyst",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502934315/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Kaiser Permanente",
-      "title": "Data Reporting & Analytics Consultant V",
-      "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502934323/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "TikTok USDS Joint Venture",
-      "title": "Data Scientist, Emerging Product",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504150365/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Plaid",
-      "title": "Senior Data Scientist - ML Forecasting",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4503794942/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Trimble Inc.",
-      "title": "Business Analyst - Managed Services",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4503309000/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Reddit, Inc.",
-      "title": "Analytics Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4479759490/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Business Analyst II, SPS FP&A Vendor Management",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4503408260/",
-      "date_posted": "2026-12-17",
+      "company": "Wintrust Financial Corporation",
+      "title": "Sr. Quantitative Analyst – Model Risk Management",
+      "location": "Rosemont, IL",
+      "url": "https://www.linkedin.com/jobs/view/4463076800/",
+      "date_posted": "2026-12-26",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Capital One",
-      "title": "Sr. Business Analyst - Global Payment Network",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4503782372/",
-      "date_posted": "2026-12-17",
+      "title": "Senior Data Analyst - Card",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4489524809/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Capital One",
-      "title": "Sr. Business Analyst, Incentive Compensation Risk Management",
-      "location": "Richmond, VA",
-      "url": "https://www.linkedin.com/jobs/view/4487284825/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "GitLab",
-      "title": "Senior Data Scientist, Enterprise Analytics",
+      "company": "Coinbase",
+      "title": "Senior Data Scientist, Platform",
       "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4487020936/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "AppLovin",
-      "title": "Measurement Data Scientist",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4454342815/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Data Scientist",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4503488583/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Google",
-      "title": "Senior Business Data Scientist, Ads Finance",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4494905998/",
-      "date_posted": "2026-12-17",
+      "url": "https://www.linkedin.com/jobs/view/4498244524/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
@@ -511,1144 +214,892 @@
       "company": "Google",
       "title": "Research Data Scientist, Ads Insights",
       "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4486075183/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Data Scientist II",
-      "location": "Arlington, VA",
-      "url": "https://www.linkedin.com/jobs/view/4503759269/",
-      "date_posted": "2026-12-17",
+      "url": "https://www.linkedin.com/jobs/view/4497504442/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "FIS",
-      "title": "Data Scientist Lead",
+      "title": "Data Scientist Senior Lead",
       "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4487029195/",
-      "date_posted": "2026-12-17",
+      "url": "https://www.linkedin.com/jobs/view/4490397055/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Amazon",
-      "title": "Data Scientist, SPX AI Lab, SPX Science",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4503492341/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Esri",
-      "title": "Business Analyst",
-      "location": "Redlands, CA",
-      "url": "https://www.linkedin.com/jobs/view/4461248489/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Nestlé",
-      "title": "Senior Sales Analytics Analyst",
-      "location": "Solon, OH",
-      "url": "https://www.linkedin.com/jobs/view/4503400440/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Plymouth Rock Assurance",
-      "title": "Senior Data Analyst",
-      "location": "Woodbridge, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4496351844/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "NielsenIQ",
-      "title": "Insights Analyst",
-      "location": "New Jersey, United States",
-      "url": "https://www.linkedin.com/jobs/view/4502473238/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "TikTok USDS Joint Venture",
-      "title": "Data Scientist, Product & Operation Analytics",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503419397/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "TikTok USDS Joint Venture",
-      "title": "Senior Data Scientist, Product & Operation Analytics",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503285925/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Robinhood",
-      "title": "Data Scientist Product, Corporate Strategy",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501634749/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "SoFi",
-      "title": "Marketing Data Scientist",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498268430/",
-      "date_posted": "2026-12-17",
+      "company": "Deutsche Bank",
+      "title": "BIN Sponsorship Product Analyst",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4464917399/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "TikTok",
-      "title": "Data Scientist (Quant Modeling) - TikTok",
+      "title": "Data Scientist - TikTok Ads",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502457415/",
-      "date_posted": "2026-12-17",
+      "url": "https://www.linkedin.com/jobs/view/4296065375/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Lyft",
-      "title": "Data Scientist, Algorithms - Integrity & Identity",
-      "location": "San Francisco County, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503406417/",
-      "date_posted": "2026-12-17",
+      "company": "Mercury",
+      "title": "Senior Analytics Engineer - Marketing",
+      "location": "Portland, OR",
+      "url": "https://www.linkedin.com/jobs/view/4495744247/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Trimble Inc.",
-      "title": "Business Analyst – ERP & Construction Accounting",
-      "location": "Lake Oswego, OR",
-      "url": "https://www.linkedin.com/jobs/view/4486340178/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Business Analyst, Retail Bank Enterprise Payments",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4503228078/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "DICK'S Sporting Goods",
-      "title": "Compliance Insights Analyst - Corporate Compliance",
-      "location": "Coraopolis, PA",
-      "url": "https://www.linkedin.com/jobs/view/4501128029/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Google",
-      "title": "Business Data Scientist, Legal and Global Affairs",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4494365967/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Business Intelligence Engineer, Global Service Compliance",
-      "location": "Bellevue, WA",
-      "url": "https://www.linkedin.com/jobs/view/4503010222/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Google",
-      "title": "Research Data Scientist, Core Metrics",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4494790481/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Business Analyst - Card Loss Forecast and Allowance",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4503212698/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Business Intelligence Engineer II, Amazon Shipping",
-      "location": "Bellevue, WA",
-      "url": "https://www.linkedin.com/jobs/view/4503237992/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Business Intelligence Engineer II, Canada-NDPE",
-      "location": "Bellevue, WA",
-      "url": "https://www.linkedin.com/jobs/view/4503248479/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Duolingo",
-      "title": "Senior Data Scientist, Forecasting",
-      "location": "Pittsburgh, PA",
-      "url": "https://www.linkedin.com/jobs/view/4494418934/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "CVS Health",
-      "title": "Senior Data Scientist - Commercial Product Strategy",
+      "company": "Reddit, Inc.",
+      "title": "Senior Data Scientist, Safety",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4503235946/",
-      "date_posted": "2026-12-16",
+      "url": "https://www.linkedin.com/jobs/view/4482410673/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Cisco",
-      "title": "Business Analyst I (Full Time) United States",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503219963/",
-      "date_posted": "2026-12-16",
+      "company": "Roblox",
+      "title": "Senior Data Scientist, Marketplace Economics",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4489084286/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Tempus AI",
-      "title": "Data Analyst, AI Apps",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4502182167/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Twitch",
-      "title": "Data Scientist, Discovery & Recommendations",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4494760991/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "SMBC Group",
-      "title": "Trade Data Analytics Engineer- Analyst",
-      "location": "Charlotte, NC",
-      "url": "https://www.linkedin.com/jobs/view/4503289339/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Robinhood",
-      "title": "Senior Credit Business Analyst",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501620358/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Rocket Lab",
-      "title": "Senior ERP Business Analyst I",
-      "location": "Long Beach, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501187643/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Clearwater Analytics",
-      "title": "Sr. Technical Data Analyst",
-      "location": "Boise, ID",
-      "url": "https://www.linkedin.com/jobs/view/4500370302/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Clearwater Analytics",
-      "title": "Senior Technical Data Analyst",
-      "location": "Boise, ID",
-      "url": "https://www.linkedin.com/jobs/view/4500362589/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "BNY",
-      "title": "Associate, Data Analyst & BI",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4502694685/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Business Analyst - Card Loss Forecasting and Allowance",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4502772570/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Esri",
-      "title": "Data Scientist I",
-      "location": "St Louis, MO",
-      "url": "https://www.linkedin.com/jobs/view/4431891442/",
-      "date_posted": "2026-12-15",
+      "company": "Roblox",
+      "title": "Senior Data Scientist - Discovery",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4436517375/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Figma",
-      "title": "Data Scientist, Marketing",
+      "title": "Technical Operations & Insights Analyst",
       "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4494075273/",
-      "date_posted": "2026-12-15",
+      "url": "https://www.linkedin.com/jobs/view/4488637093/",
+      "date_posted": "2026-12-24",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Capital One",
+      "title": "Senior Business Analyst - Global Payment Network",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4506180910/",
+      "date_posted": "2026-12-24",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Google",
-      "title": "Senior Data Scientist, Search Agent",
+      "title": "Senior Data Scientist, Video and Image Search",
       "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501803565/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Google",
-      "title": "Senior Data Scientist, Product, Search AI Experiences",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4493787645/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Google",
-      "title": "Senior Research Data Scientist, Storage Analytics -",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501493925/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Blackstone",
-      "title": "Finance - Corporate FP&A Business Analyst, Assistant Vice President",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4494739379/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Google",
-      "title": "Search Design System Data Scientist",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501487342/",
-      "date_posted": "2026-12-15",
+      "url": "https://www.linkedin.com/jobs/view/4489207151/",
+      "date_posted": "2026-12-24",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "CVS Health",
-      "title": "Lead Data Scientist - Consumer Analytics",
+      "title": "Data Scientist - CAHPS Member Engagement",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4497250665/",
-      "date_posted": "2026-12-15",
+      "url": "https://www.linkedin.com/jobs/view/4506105952/",
+      "date_posted": "2026-12-24",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Claritas Rx",
-      "title": "Associate Business Analyst",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4486261732/",
-      "date_posted": "2026-12-15",
+      "company": "Airbnb",
+      "title": "Senior Data Scientist, People Analytics & Research",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4481548253/",
+      "date_posted": "2026-12-24",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Plymouth Rock Assurance",
-      "title": "Senior Marketing Data Analyst",
-      "location": "Woodbridge, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4480548411/",
-      "date_posted": "2026-12-15",
+      "company": "Experian",
+      "title": "Expert Data Scientist, AI Fraud Applications",
+      "location": "California, United States",
+      "url": "https://www.linkedin.com/jobs/view/4490078790/",
+      "date_posted": "2026-12-24",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Tempus AI",
-      "title": "Business Intelligence Engineer",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4485759362/",
-      "date_posted": "2026-12-15",
+      "company": "BNP Paribas",
+      "title": "Associate - MBS Quantitative Analyst",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4495115273/",
+      "date_posted": "2026-12-24",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Audible",
+      "title": "Data Scientist",
+      "location": "Newark, NJ",
+      "url": "https://www.linkedin.com/jobs/view/4472779542/",
+      "date_posted": "2026-12-24",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Jefferies",
+      "title": "VP, Business Analyst - LoanIQ",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4446162314/",
+      "date_posted": "2026-12-24",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Broadridge",
+      "title": "Product Analyst",
+      "location": "Newark, NJ",
+      "url": "https://www.linkedin.com/jobs/view/4504939646/",
+      "date_posted": "2026-12-24",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Capital One",
+      "title": "Senior Associate, Data Scientist -  Consumer Credit Risk Models and Data",
+      "location": "McLean, VA",
+      "url": "https://www.linkedin.com/jobs/view/4489694442/",
+      "date_posted": "2026-12-24",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Senior Fulfillment and Logistics Data Analyst",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497125143/",
+      "date_posted": "2026-12-24",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "TikTok",
-      "title": "Business Analyst, Monetization",
+      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4320879577/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Nestlé",
-      "title": "Consumer Insights Analyst",
-      "location": "Solon, OH",
-      "url": "https://www.linkedin.com/jobs/view/4502610990/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Plaid",
-      "title": "Data Scientist - Credit (Retros)",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4486116958/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Teradata",
-      "title": "Senior Applied Data Scientist, Context Intelligence & Autonomous Systems",
-      "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4494039277/",
-      "date_posted": "2026-12-15",
+      "url": "https://www.linkedin.com/jobs/view/4505214177/",
+      "date_posted": "2026-12-24",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Microsoft",
-      "title": "Senior Data Scientist - FDE",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4502705096/",
-      "date_posted": "2026-12-15",
+      "title": "Senior Data Scientist - CoreAI",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4498175730/",
+      "date_posted": "2026-12-24",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Tesla",
-      "title": "Data Scientist, Material Planning Analytics",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502604533/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Rocket Lab",
-      "title": "Senior PLM Business Analyst II - Teamcenter Development",
-      "location": "Long Beach, CA",
-      "url": "https://www.linkedin.com/jobs/view/4484376733/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Macquarie Group",
-      "title": "Associate Business Analyst, Client",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4500368815/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Macquarie Group",
-      "title": "Loan IQ Functional Support / Business Analyst",
-      "location": "Greater Houston",
-      "url": "https://www.linkedin.com/jobs/view/4500376402/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Data Analyst - Card",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4485950208/",
-      "date_posted": "2026-12-14",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Data & Reporting Analyst, Relay Operations Center Tech & Ops integration",
-      "location": "Tempe, AZ",
-      "url": "https://www.linkedin.com/jobs/view/4501963381/",
-      "date_posted": "2026-12-14",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "DoorDash",
-      "title": "Senior Associate, Sales Analytics - Strategy & Operations",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4500308413/",
-      "date_posted": "2026-12-14",
+      "company": "General Mills",
+      "title": "Sr. D&T Data Scientist - Supply Chain/Manufacturing - Golden Valley, MN",
+      "location": "Minneapolis, MN",
+      "url": "https://www.linkedin.com/jobs/view/4496658584/",
+      "date_posted": "2026-12-23",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Google",
-      "title": "Data Scientist III, Product",
-      "location": "San Bruno, CA",
-      "url": "https://www.linkedin.com/jobs/view/4493755487/",
-      "date_posted": "2026-12-14",
+      "title": "Senior Research Data Scientist, Search Ads Agentic",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504643071/",
+      "date_posted": "2026-12-23",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "eBay",
-      "title": "Senior Business Intelligence Engineer",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4500350362/",
-      "date_posted": "2026-12-14",
+      "company": "Adobe",
+      "title": "Senior Data Scientist, ML— Fraud Prevention",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4487900552/",
+      "date_posted": "2026-12-23",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Capital One",
-      "title": "Sr. Business Analyst - Operational Risk Capital",
-      "location": "Richmond, VA",
-      "url": "https://www.linkedin.com/jobs/view/4485975431/",
-      "date_posted": "2026-12-14",
+      "title": "Senior Associate, Data Scientist - Applied AI",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4497213434/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Cisco",
+      "title": "Senior Data Scientist",
+      "location": "Durham, NC",
+      "url": "https://www.linkedin.com/jobs/view/4497298065/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Senior Data Analyst",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4505948922/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Stripe",
+      "title": "Data Analyst",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4505999361/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Susquehanna International Group",
+      "title": "Treasury Financial Data Analyst",
+      "location": "Bala-Cynwyd, PA",
+      "url": "https://www.linkedin.com/jobs/view/4406725191/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "TikTok",
+      "title": "Data Analyst Graduate (Supply Chain and Logistics- Fulfillment Centers Operations) - 2027 Start",
+      "location": "Fontana, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504696804/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Senior Copilot Business Analyst",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4505959673/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Sentara Health",
+      "title": "Enterprise Analytics Consultant - Remote",
+      "location": "Virginia Beach, VA",
+      "url": "https://www.linkedin.com/jobs/view/4480256288/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "Associate Data Scientist_Supply Chain Analytics & AI",
+      "location": "San Diego, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504699642/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Stripe",
+      "title": "Recruiting Biz Ops - Business Analyst",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4505987906/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Robinhood",
+      "title": "Analytics Engineer, Platforms Data Science",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503562707/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Senior Data Scientist -  Experimentation & Measurement",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4412033957/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Senior Data Scientist -  Experimentation & Measurement",
+      "location": "San Diego, CA",
+      "url": "https://www.linkedin.com/jobs/view/4434521909/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Data Scientist II, EngThrive Insights - CoreAI",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4489499370/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "TikTok",
+      "title": "Data Scientist Graduate (Multimedia) - 2027 Start",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504916062/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "TikTok",
+      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start (PhD)",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504694876/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Mercury",
+      "title": "Senior Data Scientist - Credit and Lending ML",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4485527881/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Susquehanna International Group",
+      "title": "ERP Business Analyst",
+      "location": "Bala-Cynwyd, PA",
+      "url": "https://www.linkedin.com/jobs/view/4487814396/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Lyft",
+      "title": "Data Scientist, Causal Inference - Lyft Go",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4505983893/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "MUFG",
+      "title": "SCF Business Analyst - Analyst",
+      "location": "Tampa, FL",
+      "url": "https://www.linkedin.com/jobs/view/4506100860/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Senior SAP SD Business Analyst",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497293562/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "TikTok",
+      "title": "Data Business Analyst - Graduate (GBS) - 2027 Start",
+      "location": "New York, United States",
+      "url": "https://www.linkedin.com/jobs/view/4504914060/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Workday",
+      "title": "Sr FIN Reporting and Analytics Consultant - Workday Success Plans",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4503850422/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Capital One",
+      "title": "Sr. Data Analyst - Retail Bank",
+      "location": "McLean, VA",
+      "url": "https://www.linkedin.com/jobs/view/4505425222/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Capital One",
+      "title": "Senior Data Analyst - Global Payment Network",
+      "location": "Houston, TX",
+      "url": "https://www.linkedin.com/jobs/view/4496767764/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Amazon",
+      "title": "Business Intelligence Engineer III, SCOT-FO",
+      "location": "Austin, TX",
+      "url": "https://www.linkedin.com/jobs/view/4505435893/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Capital One",
+      "title": "Senior Business Analyst, Credit Loss Forecasts",
+      "location": "McLean, VA",
+      "url": "https://www.linkedin.com/jobs/view/4505422310/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Esri",
+      "title": "Sr. Product Engineer - ArcGIS Business Analyst Enterprise",
+      "location": "Redlands, CA",
+      "url": "https://www.linkedin.com/jobs/view/4427174761/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Google",
+      "title": "Senior Business Data Scientist, AI/ML, Google Cloud",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4496600321/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Amazon",
+      "title": "Data Scientist, Fleet Planning, Global Fleet Products",
+      "location": "Arlington, VA",
+      "url": "https://www.linkedin.com/jobs/view/4505434944/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Jefferies",
+      "title": "Data Scientist / Biostatistician",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4463608270/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Claritas Rx",
+      "title": "Business Analyst",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4503544539/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Rippling",
+      "title": "Senior Data Analyst, GTM",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505193190/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Susquehanna International Group",
+      "title": "Exchange Fee Data Analyst | Experienced Hire",
+      "location": "Bala-Cynwyd, PA",
+      "url": "https://www.linkedin.com/jobs/view/4406716728/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Rippling",
+      "title": "Senior Analytics Engineer, GTM",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505177706/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "TikTok",
+      "title": "Senior Data Scientist - TikTok Shop (Supply Chain and Logistics)",
+      "location": "Seattle, WA",
+      "url": "https://www.linkedin.com/jobs/view/4504613080/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "TikTok",
+      "title": "Lead Data Scientist (User Growth)-TikTok",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504491995/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "TikTok",
+      "title": "Data Scientist - Multimedia",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504610054/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Roblox",
+      "title": "Senior Data Scientist, Ads Systems",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4496240452/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "UnitedHealthcare",
+      "title": "Business Analyst - COVE Consumer",
+      "location": "Minnetonka, MN",
+      "url": "https://www.linkedin.com/jobs/view/4505488542/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Google",
+      "title": "Senior Business Data Analyst, Trust and Safety",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4503652685/",
+      "date_posted": "2026-12-21",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "EmblemHealth",
+      "title": "Sr. Analyst, Digital HEDIS & Quality Analytics (Remote)",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4503677220/",
+      "date_posted": "2026-12-21",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "BNY",
+      "title": "Associate, Reporting Analyst",
+      "location": "Pittsburgh, PA",
+      "url": "https://www.linkedin.com/jobs/view/4504899250/",
+      "date_posted": "2026-12-21",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "DoorDash",
+      "title": "Data Scientist / Senior Data Scientist",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/3987286123/",
+      "date_posted": "2026-12-21",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Capital One",
       "title": "Senior Associate, Data Scientist - Credit Card Innovation",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4469537410/",
-      "date_posted": "2026-12-14",
+      "location": "Cambridge, MA",
+      "url": "https://www.linkedin.com/jobs/view/4472298019/",
+      "date_posted": "2026-12-21",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Amazon",
-      "title": "Sr. Business Analyst, Amazon Ads",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4502226254/",
-      "date_posted": "2026-12-14",
+      "company": "CrowdStrike",
+      "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
+      "location": "Texas, United States",
+      "url": "https://www.linkedin.com/jobs/view/4502875830/",
+      "date_posted": "2026-12-21",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "eBay",
-      "title": "SEO Data Scientist",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500354176/",
-      "date_posted": "2026-12-14",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "SoFi",
-      "title": "Data Scientist",
-      "location": "Cottonwood Heights, UT",
-      "url": "https://www.linkedin.com/jobs/view/4495545885/",
-      "date_posted": "2026-12-14",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Prologis",
-      "title": "Data Scientist",
-      "location": "Newport Beach, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502252256/",
-      "date_posted": "2026-12-14",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Motorola Solutions",
-      "title": "Speech and Network Data Scientist",
-      "location": "Richardson, TX",
-      "url": "https://www.linkedin.com/jobs/view/4501984648/",
-      "date_posted": "2026-12-14",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Pinterest",
-      "title": "Data Analytics Engineer II",
+      "company": "Charles Schwab",
+      "title": "Business Analyst(Sciex Analyst and/or Sciex OS)",
       "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4469503700/",
-      "date_posted": "2026-12-14",
+      "url": "https://www.linkedin.com/jobs/view/4503135463/",
+      "date_posted": "2026-12-21",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Notion",
-      "title": "Data Scientist, Growth Marketing",
+      "company": "Robinhood",
+      "title": "Analytics Engineer, Finance & Strategy",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503133292/",
+      "date_posted": "2026-12-21",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Robinhood",
+      "title": "Senior Data Scientist, Brokerage",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4502261552/",
-      "date_posted": "2026-12-14",
+      "url": "https://www.linkedin.com/jobs/view/4503129472/",
+      "date_posted": "2026-12-21",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Wintrust Financial Corporation",
-      "title": "Strategy Business Analyst - WLF",
-      "location": "Rosemont, IL",
-      "url": "https://www.linkedin.com/jobs/view/4500342529/",
-      "date_posted": "2026-12-14",
+      "company": "Microsoft",
+      "title": "Data Scientist II, M365 Copilot",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4472278495/",
+      "date_posted": "2026-12-21",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Capital One",
-      "title": "Senior Business Analyst- PULSE - Global Payment Network",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4468866527/",
-      "date_posted": "2026-12-13",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Data Scientist, Central Data Engineering and Analytics, NA Stores",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4501789507/",
-      "date_posted": "2026-12-13",
+      "company": "Reddit, Inc.",
+      "title": "Senior Data Scientist, Ads",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4453645190/",
+      "date_posted": "2026-12-21",
       "salary": "",
       "ats": "LinkedIn"
     }
   ],
   "new_jobs": [
     {
+      "company": "TikTok",
+      "title": "Business Analyst - TikTok Local Services",
+      "location": "New York, United States",
+      "url": "https://www.linkedin.com/jobs/view/4505552051/",
+      "date_posted": "2026-12-28",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
       "company": "Capital One",
       "title": "Senior Data Analyst - Emerging Payments & AirKey",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4488734147/",
-      "date_posted": "2026-12-20",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4483327704/",
+      "date_posted": "2026-12-27",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "DoorDash",
-      "title": "Data Scientist / Senior Data Scientist",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/3987284167/",
-      "date_posted": "2026-12-20",
+      "title": "Senior Data Scientist, Brand Analytics",
+      "location": "Austin, TX",
+      "url": "https://www.linkedin.com/jobs/view/4489321064/",
+      "date_posted": "2026-12-27",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Google",
-      "title": "Product Data Scientist, YouTube Search and Viewer AI",
-      "location": "San Bruno, CA",
-      "url": "https://www.linkedin.com/jobs/view/4479355190/",
-      "date_posted": "2026-12-20",
+      "company": "Brex",
+      "title": "Data Scientist II, Applied ML",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4474541246/",
+      "date_posted": "2026-12-27",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Block",
-      "title": "Senior Analytics Engineer, AI & DX Analytics",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4471815087/",
-      "date_posted": "2026-12-20",
+      "company": "Amazon",
+      "title": "Data Scientist, Amazon Private Brands, PBI Selection Guidance",
+      "location": "San Diego, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506658343/",
+      "date_posted": "2026-12-27",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Jefferies",
-      "title": "Data Scientist – Equity Research",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4470991185/",
-      "date_posted": "2026-12-20",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "SMBC Group",
-      "title": "HR Analytics Consultant",
-      "location": "Charlotte, NC",
-      "url": "https://www.linkedin.com/jobs/view/4488709516/",
-      "date_posted": "2026-12-20",
+      "company": "LinkedIn",
+      "title": "Senior Associate, Sales Analytics",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506642738/",
+      "date_posted": "2026-12-27",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Sony Interactive Entertainment",
-      "title": "Senior Product Analyst",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4413370337/",
-      "date_posted": "2026-12-20",
+      "title": "Audience Business Analyst",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4481000620/",
+      "date_posted": "2026-12-27",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Reddit, Inc.",
-      "title": "Senior Data Scientist - Consumer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4453659171/",
-      "date_posted": "2026-12-20",
+      "company": "Plaid",
+      "title": "Senior Data Scientist - Embedded Insights",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4465884835/",
+      "date_posted": "2026-12-27",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Senior Data Scientist - M365 Copilot, Agents & Platform - Turing Team",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4481572578/",
+      "date_posted": "2026-12-27",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Tempus AI",
+      "title": "Data Scientist II, Outcomes Research",
+      "location": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4473804569/",
+      "date_posted": "2026-12-27",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Snowflake",
+      "title": "Senior Data Scientist - Product",
+      "location": "Bellevue, WA",
+      "url": "https://www.linkedin.com/jobs/view/4266589959/",
+      "date_posted": "2026-12-27",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Lyft",
+      "title": "Data Scientist, Algorithms - Dynamic Pricing",
+      "location": "San Francisco County, CA",
+      "url": "https://www.linkedin.com/jobs/view/4474556180/",
+      "date_posted": "2026-12-27",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Capital One",
+      "title": "Senior Data Analyst - Analytics & Transformation",
+      "location": "McLean, VA",
+      "url": "https://www.linkedin.com/jobs/view/4456716794/",
+      "date_posted": "2026-12-26",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Esri",
+      "title": "Reporting Analyst",
+      "location": "Redlands, CA",
+      "url": "https://www.linkedin.com/jobs/view/4456736712/",
+      "date_posted": "2026-12-26",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Roblox",
+      "title": "Senior Data Analyst, Moderation Operations",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4489504757/",
+      "date_posted": "2026-12-26",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Sentara Health",
-      "title": "Enterprise Analytics Consultant - Remote",
-      "location": "Norfolk, VA",
-      "url": "https://www.linkedin.com/jobs/view/4479642385/",
-      "date_posted": "2026-12-20",
+      "title": "Enterprise Analytics Consultant",
+      "location": "Virginia, United States",
+      "url": "https://www.linkedin.com/jobs/view/4489242983/",
+      "date_posted": "2026-12-26",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Capital One",
-      "title": "Senior Data Analyst - Commercial Deposit Analytics",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4504368127/",
-      "date_posted": "2026-12-19",
+      "company": "Robinhood",
+      "title": "Senior Data Scientist, Experimentation",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4489321051/",
+      "date_posted": "2026-12-26",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Capital One",
-      "title": "Sr. Business Analyst, Credit & Sales Intelligence",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504358579/",
-      "date_posted": "2026-12-19",
+      "company": "Lyft",
+      "title": "Data Scientist, Algorithms - Pricing - Rider Engagement",
+      "location": "San Francisco County, CA",
+      "url": "https://www.linkedin.com/jobs/view/4482742243/",
+      "date_posted": "2026-12-26",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Amazon",
-      "title": "Senior Business Intelligence Engineer, Supply Chain Execution",
-      "location": "Bellevue, WA",
-      "url": "https://www.linkedin.com/jobs/view/4504189705/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Sr. Business Analyst, AI Underwriting Infrastructure",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504348992/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Sr. Business Analyst, Commercial Real Estate",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4480393375/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Broadridge",
-      "title": "Sr. Proxy Campaign Business Analyst (Hybrid - Edgewood, NY or Boston, MA)",
-      "location": "Edgewood, NY",
-      "url": "https://www.linkedin.com/jobs/view/4471801468/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Toast",
-      "title": "Product Analyst",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4504195433/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Toast",
-      "title": "Senior Product Analyst",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4504301241/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Okta",
-      "title": "Senior Product Analyst - Workday Expense",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4398254637/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Toast",
-      "title": "Senior Analytics Engineer, Product Analytics",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4504193514/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Plaid",
-      "title": "Senior Analytics Engineer",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4480522561/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "UnitedHealthcare",
-      "title": "Data Analyst I - UHC COVE Provider Experience",
-      "location": "Minnetonka, MN",
-      "url": "https://www.linkedin.com/jobs/view/4503339556/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "UnitedHealthcare",
-      "title": "Senior Data Analyst, Clinical Program Evaluation and Data Science - Hopkins, MN",
-      "location": "Eden Prairie, MN",
-      "url": "https://www.linkedin.com/jobs/view/4504392046/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "UnitedHealthcare",
-      "title": "Sr. Marketing Data Analyst - Remote",
-      "location": "Minnetonka, MN",
-      "url": "https://www.linkedin.com/jobs/view/4504348363/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "UnitedHealthcare",
-      "title": "Sr Product Analyst - Office-Based- Minnetonka, MN",
-      "location": "Minnetonka, MN",
-      "url": "https://www.linkedin.com/jobs/view/4504347441/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "UnitedHealthcare",
-      "title": "Senior Data Scientist - Remote",
-      "location": "Minnetonka, MN",
-      "url": "https://www.linkedin.com/jobs/view/4504386245/",
-      "date_posted": "2026-12-19",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Data Analyst - Enterprise Services",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4504161896/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Business Analyst - Operations Performance & Analytics",
-      "location": "Richmond, VA",
-      "url": "https://www.linkedin.com/jobs/view/4487783551/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Sr. Business Analyst - People Strategy & Analytics",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4487773909/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Sr. Business Analyst- Business Cards and Payments",
-      "location": "Richmond, VA",
-      "url": "https://www.linkedin.com/jobs/view/4504115614/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Sr. Business Intelligence Engineer, Sort Tech",
-      "location": "Tempe, AZ",
-      "url": "https://www.linkedin.com/jobs/view/4503903594/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Google",
-      "title": "Business Data Scientist, Growth and Opportunity Marketing",
-      "location": "New York, United States",
-      "url": "https://www.linkedin.com/jobs/view/4486906568/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Data Scientist, Web Security",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4502544442/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Esri",
-      "title": "Sr. Business Analyst - Marketing/Sales",
-      "location": "Riverside, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504149343/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Google",
-      "title": "Research Data Scientist, Ads Metrics",
-      "location": "New York, United States",
-      "url": "https://www.linkedin.com/jobs/view/4502922540/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Esri",
-      "title": "Sr. Business Analyst - Integrations",
-      "location": "Riverside, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504139715/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Associate, Data Scientist -  Alternative Data Strategy",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4504131048/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Business Analyst - Credit Reporting & Performance",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4453118946/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Quantitative Analyst - Global Finance",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4471486357/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "AppFolio",
-      "title": "Sr. Data Scientist",
-      "location": "Goleta, CA",
-      "url": "https://www.linkedin.com/jobs/view/4487565893/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "CVS Health",
-      "title": "Senior Data Scientist - Pricing Optimization",
+      "company": "Motorola Solutions",
+      "title": "Category Analyst",
       "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504154226/",
-      "date_posted": "2026-12-18",
+      "url": "https://www.linkedin.com/jobs/view/4473941542/",
+      "date_posted": "2026-12-26",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Kaiser Permanente",
-      "title": "Data Reporting and Analytics Consultant III  - Risk Adjustment, Medicare/Medicaid/ACA",
-      "location": "Pasadena, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502929503/",
-      "date_posted": "2026-12-18",
+      "company": "Robinhood",
+      "title": "Senior Data Scientist, Product",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4479467300/",
+      "date_posted": "2026-12-26",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Kaiser Permanente",
-      "title": "Data Reporting and Analytics Consultant IV - Risk Adjustment",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502934362/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Technical Product Analyst",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502934315/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Kaiser Permanente",
-      "title": "Data Reporting & Analytics Consultant V",
-      "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502934323/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "TikTok USDS Joint Venture",
-      "title": "Data Scientist, Emerging Product",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504150365/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Plaid",
-      "title": "Senior Data Scientist - ML Forecasting",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4503794942/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Trimble Inc.",
-      "title": "Business Analyst - Managed Services",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4503309000/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Reddit, Inc.",
-      "title": "Analytics Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4479759490/",
-      "date_posted": "2026-12-18",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Business Analyst II, SPS FP&A Vendor Management",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4503408260/",
-      "date_posted": "2026-12-17",
+      "company": "Wintrust Financial Corporation",
+      "title": "Sr. Quantitative Analyst – Model Risk Management",
+      "location": "Rosemont, IL",
+      "url": "https://www.linkedin.com/jobs/view/4463076800/",
+      "date_posted": "2026-12-26",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Capital One",
-      "title": "Sr. Business Analyst - Global Payment Network",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4503782372/",
-      "date_posted": "2026-12-17",
+      "title": "Senior Data Analyst - Card",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4489524809/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Capital One",
-      "title": "Sr. Business Analyst, Incentive Compensation Risk Management",
-      "location": "Richmond, VA",
-      "url": "https://www.linkedin.com/jobs/view/4487284825/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "GitLab",
-      "title": "Senior Data Scientist, Enterprise Analytics",
+      "company": "Coinbase",
+      "title": "Senior Data Scientist, Platform",
       "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4487020936/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "AppLovin",
-      "title": "Measurement Data Scientist",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4454342815/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Data Scientist",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4503488583/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Google",
-      "title": "Senior Business Data Scientist, Ads Finance",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4494905998/",
-      "date_posted": "2026-12-17",
+      "url": "https://www.linkedin.com/jobs/view/4498244524/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
@@ -1656,620 +1107,683 @@
       "company": "Google",
       "title": "Research Data Scientist, Ads Insights",
       "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4486075183/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Data Scientist II",
-      "location": "Arlington, VA",
-      "url": "https://www.linkedin.com/jobs/view/4503759269/",
-      "date_posted": "2026-12-17",
+      "url": "https://www.linkedin.com/jobs/view/4497504442/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "FIS",
-      "title": "Data Scientist Lead",
+      "title": "Data Scientist Senior Lead",
       "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4487029195/",
-      "date_posted": "2026-12-17",
+      "url": "https://www.linkedin.com/jobs/view/4490397055/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Amazon",
-      "title": "Data Scientist, SPX AI Lab, SPX Science",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4503492341/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Esri",
-      "title": "Business Analyst",
-      "location": "Redlands, CA",
-      "url": "https://www.linkedin.com/jobs/view/4461248489/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Nestlé",
-      "title": "Senior Sales Analytics Analyst",
-      "location": "Solon, OH",
-      "url": "https://www.linkedin.com/jobs/view/4503400440/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Plymouth Rock Assurance",
-      "title": "Senior Data Analyst",
-      "location": "Woodbridge, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4496351844/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "NielsenIQ",
-      "title": "Insights Analyst",
-      "location": "New Jersey, United States",
-      "url": "https://www.linkedin.com/jobs/view/4502473238/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "TikTok USDS Joint Venture",
-      "title": "Data Scientist, Product & Operation Analytics",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503419397/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "TikTok USDS Joint Venture",
-      "title": "Senior Data Scientist, Product & Operation Analytics",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503285925/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Robinhood",
-      "title": "Data Scientist Product, Corporate Strategy",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501634749/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "SoFi",
-      "title": "Marketing Data Scientist",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498268430/",
-      "date_posted": "2026-12-17",
+      "company": "Deutsche Bank",
+      "title": "BIN Sponsorship Product Analyst",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4464917399/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "TikTok",
-      "title": "Data Scientist (Quant Modeling) - TikTok",
+      "title": "Data Scientist - TikTok Ads",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502457415/",
-      "date_posted": "2026-12-17",
+      "url": "https://www.linkedin.com/jobs/view/4296065375/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Lyft",
-      "title": "Data Scientist, Algorithms - Integrity & Identity",
-      "location": "San Francisco County, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503406417/",
-      "date_posted": "2026-12-17",
+      "company": "Mercury",
+      "title": "Senior Analytics Engineer - Marketing",
+      "location": "Portland, OR",
+      "url": "https://www.linkedin.com/jobs/view/4495744247/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Trimble Inc.",
-      "title": "Business Analyst – ERP & Construction Accounting",
-      "location": "Lake Oswego, OR",
-      "url": "https://www.linkedin.com/jobs/view/4486340178/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Business Analyst, Retail Bank Enterprise Payments",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4503228078/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "DICK'S Sporting Goods",
-      "title": "Compliance Insights Analyst - Corporate Compliance",
-      "location": "Coraopolis, PA",
-      "url": "https://www.linkedin.com/jobs/view/4501128029/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Google",
-      "title": "Business Data Scientist, Legal and Global Affairs",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4494365967/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Business Intelligence Engineer, Global Service Compliance",
-      "location": "Bellevue, WA",
-      "url": "https://www.linkedin.com/jobs/view/4503010222/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Google",
-      "title": "Research Data Scientist, Core Metrics",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4494790481/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Business Analyst - Card Loss Forecast and Allowance",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4503212698/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Business Intelligence Engineer II, Amazon Shipping",
-      "location": "Bellevue, WA",
-      "url": "https://www.linkedin.com/jobs/view/4503237992/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Business Intelligence Engineer II, Canada-NDPE",
-      "location": "Bellevue, WA",
-      "url": "https://www.linkedin.com/jobs/view/4503248479/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Duolingo",
-      "title": "Senior Data Scientist, Forecasting",
-      "location": "Pittsburgh, PA",
-      "url": "https://www.linkedin.com/jobs/view/4494418934/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "CVS Health",
-      "title": "Senior Data Scientist - Commercial Product Strategy",
+      "company": "Reddit, Inc.",
+      "title": "Senior Data Scientist, Safety",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4503235946/",
-      "date_posted": "2026-12-16",
+      "url": "https://www.linkedin.com/jobs/view/4482410673/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Cisco",
-      "title": "Business Analyst I (Full Time) United States",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503219963/",
-      "date_posted": "2026-12-16",
+      "company": "Roblox",
+      "title": "Senior Data Scientist, Marketplace Economics",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4489084286/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Tempus AI",
-      "title": "Data Analyst, AI Apps",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4502182167/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Twitch",
-      "title": "Data Scientist, Discovery & Recommendations",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4494760991/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "SMBC Group",
-      "title": "Trade Data Analytics Engineer- Analyst",
-      "location": "Charlotte, NC",
-      "url": "https://www.linkedin.com/jobs/view/4503289339/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Robinhood",
-      "title": "Senior Credit Business Analyst",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501620358/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Rocket Lab",
-      "title": "Senior ERP Business Analyst I",
-      "location": "Long Beach, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501187643/",
-      "date_posted": "2026-12-16",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Clearwater Analytics",
-      "title": "Sr. Technical Data Analyst",
-      "location": "Boise, ID",
-      "url": "https://www.linkedin.com/jobs/view/4500370302/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Clearwater Analytics",
-      "title": "Senior Technical Data Analyst",
-      "location": "Boise, ID",
-      "url": "https://www.linkedin.com/jobs/view/4500362589/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "BNY",
-      "title": "Associate, Data Analyst & BI",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4502694685/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Business Analyst - Card Loss Forecasting and Allowance",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4502772570/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Esri",
-      "title": "Data Scientist I",
-      "location": "St Louis, MO",
-      "url": "https://www.linkedin.com/jobs/view/4431891442/",
-      "date_posted": "2026-12-15",
+      "company": "Roblox",
+      "title": "Senior Data Scientist - Discovery",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4436517375/",
+      "date_posted": "2026-12-25",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Figma",
-      "title": "Data Scientist, Marketing",
+      "title": "Technical Operations & Insights Analyst",
       "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4494075273/",
-      "date_posted": "2026-12-15",
+      "url": "https://www.linkedin.com/jobs/view/4488637093/",
+      "date_posted": "2026-12-24",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Capital One",
+      "title": "Senior Business Analyst - Global Payment Network",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4506180910/",
+      "date_posted": "2026-12-24",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Google",
-      "title": "Senior Data Scientist, Search Agent",
+      "title": "Senior Data Scientist, Video and Image Search",
       "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501803565/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Google",
-      "title": "Senior Data Scientist, Product, Search AI Experiences",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4493787645/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Google",
-      "title": "Senior Research Data Scientist, Storage Analytics -",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501493925/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Blackstone",
-      "title": "Finance - Corporate FP&A Business Analyst, Assistant Vice President",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4494739379/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Google",
-      "title": "Search Design System Data Scientist",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501487342/",
-      "date_posted": "2026-12-15",
+      "url": "https://www.linkedin.com/jobs/view/4489207151/",
+      "date_posted": "2026-12-24",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "CVS Health",
-      "title": "Lead Data Scientist - Consumer Analytics",
+      "title": "Data Scientist - CAHPS Member Engagement",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4497250665/",
-      "date_posted": "2026-12-15",
+      "url": "https://www.linkedin.com/jobs/view/4506105952/",
+      "date_posted": "2026-12-24",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Claritas Rx",
-      "title": "Associate Business Analyst",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4486261732/",
-      "date_posted": "2026-12-15",
+      "company": "Airbnb",
+      "title": "Senior Data Scientist, People Analytics & Research",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4481548253/",
+      "date_posted": "2026-12-24",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Plymouth Rock Assurance",
-      "title": "Senior Marketing Data Analyst",
-      "location": "Woodbridge, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4480548411/",
-      "date_posted": "2026-12-15",
+      "company": "Experian",
+      "title": "Expert Data Scientist, AI Fraud Applications",
+      "location": "California, United States",
+      "url": "https://www.linkedin.com/jobs/view/4490078790/",
+      "date_posted": "2026-12-24",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "BNP Paribas",
+      "title": "Associate - MBS Quantitative Analyst",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4495115273/",
+      "date_posted": "2026-12-24",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Audible",
+      "title": "Data Scientist",
+      "location": "Newark, NJ",
+      "url": "https://www.linkedin.com/jobs/view/4472779542/",
+      "date_posted": "2026-12-24",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Jefferies",
+      "title": "VP, Business Analyst - LoanIQ",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4446162314/",
+      "date_posted": "2026-12-24",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Broadridge",
+      "title": "Product Analyst",
+      "location": "Newark, NJ",
+      "url": "https://www.linkedin.com/jobs/view/4504939646/",
+      "date_posted": "2026-12-24",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Capital One",
+      "title": "Senior Associate, Data Scientist -  Consumer Credit Risk Models and Data",
+      "location": "McLean, VA",
+      "url": "https://www.linkedin.com/jobs/view/4489694442/",
+      "date_posted": "2026-12-24",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Senior Fulfillment and Logistics Data Analyst",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497125143/",
+      "date_posted": "2026-12-24",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "TikTok",
-      "title": "Business Analyst, Monetization",
+      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4320879577/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Nestlé",
-      "title": "Consumer Insights Analyst",
-      "location": "Solon, OH",
-      "url": "https://www.linkedin.com/jobs/view/4502610990/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Teradata",
-      "title": "Senior Applied Data Scientist, Context Intelligence & Autonomous Systems",
-      "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4494039277/",
-      "date_posted": "2026-12-15",
+      "url": "https://www.linkedin.com/jobs/view/4505214177/",
+      "date_posted": "2026-12-24",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Microsoft",
-      "title": "Senior Data Scientist - FDE",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4502705096/",
-      "date_posted": "2026-12-15",
+      "title": "Senior Data Scientist - CoreAI",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4498175730/",
+      "date_posted": "2026-12-24",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Tesla",
-      "title": "Data Scientist, Material Planning Analytics",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502604533/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Macquarie Group",
-      "title": "Associate Business Analyst, Client",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4500368815/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Macquarie Group",
-      "title": "Loan IQ Functional Support / Business Analyst",
-      "location": "Greater Houston",
-      "url": "https://www.linkedin.com/jobs/view/4500376402/",
-      "date_posted": "2026-12-15",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Capital One",
-      "title": "Senior Data Analyst - Card",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4485950208/",
-      "date_posted": "2026-12-14",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Data & Reporting Analyst, Relay Operations Center Tech & Ops integration",
-      "location": "Tempe, AZ",
-      "url": "https://www.linkedin.com/jobs/view/4501963381/",
-      "date_posted": "2026-12-14",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "DoorDash",
-      "title": "Senior Associate, Sales Analytics - Strategy & Operations",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4500308413/",
-      "date_posted": "2026-12-14",
+      "company": "General Mills",
+      "title": "Sr. D&T Data Scientist - Supply Chain/Manufacturing - Golden Valley, MN",
+      "location": "Minneapolis, MN",
+      "url": "https://www.linkedin.com/jobs/view/4496658584/",
+      "date_posted": "2026-12-23",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Google",
-      "title": "Data Scientist III, Product",
-      "location": "San Bruno, CA",
-      "url": "https://www.linkedin.com/jobs/view/4493755487/",
-      "date_posted": "2026-12-14",
+      "title": "Senior Research Data Scientist, Search Ads Agentic",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504643071/",
+      "date_posted": "2026-12-23",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "eBay",
-      "title": "Senior Business Intelligence Engineer",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4500350362/",
-      "date_posted": "2026-12-14",
+      "company": "Adobe",
+      "title": "Senior Data Scientist, ML— Fraud Prevention",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4487900552/",
+      "date_posted": "2026-12-23",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Capital One",
-      "title": "Sr. Business Analyst - Operational Risk Capital",
-      "location": "Richmond, VA",
-      "url": "https://www.linkedin.com/jobs/view/4485975431/",
-      "date_posted": "2026-12-14",
+      "title": "Senior Associate, Data Scientist - Applied AI",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4497213434/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Cisco",
+      "title": "Senior Data Scientist",
+      "location": "Durham, NC",
+      "url": "https://www.linkedin.com/jobs/view/4497298065/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Senior Data Analyst",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4505948922/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Stripe",
+      "title": "Data Analyst",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4505999361/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Susquehanna International Group",
+      "title": "Treasury Financial Data Analyst",
+      "location": "Bala-Cynwyd, PA",
+      "url": "https://www.linkedin.com/jobs/view/4406725191/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "TikTok",
+      "title": "Data Analyst Graduate (Supply Chain and Logistics- Fulfillment Centers Operations) - 2027 Start",
+      "location": "Fontana, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504696804/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Senior Copilot Business Analyst",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4505959673/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Sentara Health",
+      "title": "Enterprise Analytics Consultant - Remote",
+      "location": "Virginia Beach, VA",
+      "url": "https://www.linkedin.com/jobs/view/4480256288/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "Associate Data Scientist_Supply Chain Analytics & AI",
+      "location": "San Diego, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504699642/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Stripe",
+      "title": "Recruiting Biz Ops - Business Analyst",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4505987906/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Robinhood",
+      "title": "Analytics Engineer, Platforms Data Science",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503562707/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Senior Data Scientist -  Experimentation & Measurement",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4412033957/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Senior Data Scientist -  Experimentation & Measurement",
+      "location": "San Diego, CA",
+      "url": "https://www.linkedin.com/jobs/view/4434521909/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Data Scientist II, EngThrive Insights - CoreAI",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4489499370/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "TikTok",
+      "title": "Data Scientist Graduate (Multimedia) - 2027 Start",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504916062/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "TikTok",
+      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start (PhD)",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504694876/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Mercury",
+      "title": "Senior Data Scientist - Credit and Lending ML",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4485527881/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Susquehanna International Group",
+      "title": "ERP Business Analyst",
+      "location": "Bala-Cynwyd, PA",
+      "url": "https://www.linkedin.com/jobs/view/4487814396/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Lyft",
+      "title": "Data Scientist, Causal Inference - Lyft Go",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4505983893/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "MUFG",
+      "title": "SCF Business Analyst - Analyst",
+      "location": "Tampa, FL",
+      "url": "https://www.linkedin.com/jobs/view/4506100860/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Senior SAP SD Business Analyst",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497293562/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "TikTok",
+      "title": "Data Business Analyst - Graduate (GBS) - 2027 Start",
+      "location": "New York, United States",
+      "url": "https://www.linkedin.com/jobs/view/4504914060/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Workday",
+      "title": "Sr FIN Reporting and Analytics Consultant - Workday Success Plans",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4503850422/",
+      "date_posted": "2026-12-23",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Capital One",
+      "title": "Sr. Data Analyst - Retail Bank",
+      "location": "McLean, VA",
+      "url": "https://www.linkedin.com/jobs/view/4505425222/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Capital One",
+      "title": "Senior Data Analyst - Global Payment Network",
+      "location": "Houston, TX",
+      "url": "https://www.linkedin.com/jobs/view/4496767764/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Amazon",
+      "title": "Business Intelligence Engineer III, SCOT-FO",
+      "location": "Austin, TX",
+      "url": "https://www.linkedin.com/jobs/view/4505435893/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Capital One",
+      "title": "Senior Business Analyst, Credit Loss Forecasts",
+      "location": "McLean, VA",
+      "url": "https://www.linkedin.com/jobs/view/4505422310/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Esri",
+      "title": "Sr. Product Engineer - ArcGIS Business Analyst Enterprise",
+      "location": "Redlands, CA",
+      "url": "https://www.linkedin.com/jobs/view/4427174761/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Google",
+      "title": "Senior Business Data Scientist, AI/ML, Google Cloud",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4496600321/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Amazon",
+      "title": "Data Scientist, Fleet Planning, Global Fleet Products",
+      "location": "Arlington, VA",
+      "url": "https://www.linkedin.com/jobs/view/4505434944/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Jefferies",
+      "title": "Data Scientist / Biostatistician",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4463608270/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Claritas Rx",
+      "title": "Business Analyst",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/4503544539/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Rippling",
+      "title": "Senior Data Analyst, GTM",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505193190/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Susquehanna International Group",
+      "title": "Exchange Fee Data Analyst | Experienced Hire",
+      "location": "Bala-Cynwyd, PA",
+      "url": "https://www.linkedin.com/jobs/view/4406716728/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Rippling",
+      "title": "Senior Analytics Engineer, GTM",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505177706/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "TikTok",
+      "title": "Senior Data Scientist - TikTok Shop (Supply Chain and Logistics)",
+      "location": "Seattle, WA",
+      "url": "https://www.linkedin.com/jobs/view/4504613080/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "TikTok",
+      "title": "Lead Data Scientist (User Growth)-TikTok",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504491995/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "TikTok",
+      "title": "Data Scientist - Multimedia",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504610054/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Roblox",
+      "title": "Senior Data Scientist, Ads Systems",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4496240452/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "UnitedHealthcare",
+      "title": "Business Analyst - COVE Consumer",
+      "location": "Minnetonka, MN",
+      "url": "https://www.linkedin.com/jobs/view/4505488542/",
+      "date_posted": "2026-12-22",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Google",
+      "title": "Senior Business Data Analyst, Trust and Safety",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4503652685/",
+      "date_posted": "2026-12-21",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "EmblemHealth",
+      "title": "Sr. Analyst, Digital HEDIS & Quality Analytics (Remote)",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4503677220/",
+      "date_posted": "2026-12-21",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "BNY",
+      "title": "Associate, Reporting Analyst",
+      "location": "Pittsburgh, PA",
+      "url": "https://www.linkedin.com/jobs/view/4504899250/",
+      "date_posted": "2026-12-21",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "DoorDash",
+      "title": "Data Scientist / Senior Data Scientist",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/3987286123/",
+      "date_posted": "2026-12-21",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
       "company": "Capital One",
       "title": "Senior Associate, Data Scientist - Credit Card Innovation",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4469537410/",
-      "date_posted": "2026-12-14",
+      "location": "Cambridge, MA",
+      "url": "https://www.linkedin.com/jobs/view/4472298019/",
+      "date_posted": "2026-12-21",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Amazon",
-      "title": "Sr. Business Analyst, Amazon Ads",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4502226254/",
-      "date_posted": "2026-12-14",
+      "company": "CrowdStrike",
+      "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
+      "location": "Texas, United States",
+      "url": "https://www.linkedin.com/jobs/view/4502875830/",
+      "date_posted": "2026-12-21",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "eBay",
-      "title": "SEO Data Scientist",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500354176/",
-      "date_posted": "2026-12-14",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "SoFi",
-      "title": "Data Scientist",
-      "location": "Cottonwood Heights, UT",
-      "url": "https://www.linkedin.com/jobs/view/4495545885/",
-      "date_posted": "2026-12-14",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Prologis",
-      "title": "Data Scientist",
-      "location": "Newport Beach, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502252256/",
-      "date_posted": "2026-12-14",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Motorola Solutions",
-      "title": "Speech and Network Data Scientist",
-      "location": "Richardson, TX",
-      "url": "https://www.linkedin.com/jobs/view/4501984648/",
-      "date_posted": "2026-12-14",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Pinterest",
-      "title": "Data Analytics Engineer II",
+      "company": "Charles Schwab",
+      "title": "Business Analyst(Sciex Analyst and/or Sciex OS)",
       "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4469503700/",
-      "date_posted": "2026-12-14",
+      "url": "https://www.linkedin.com/jobs/view/4503135463/",
+      "date_posted": "2026-12-21",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Notion",
-      "title": "Data Scientist, Growth Marketing",
+      "company": "Robinhood",
+      "title": "Analytics Engineer, Finance & Strategy",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503133292/",
+      "date_posted": "2026-12-21",
+      "salary": "",
+      "ats": "LinkedIn"
+    },
+    {
+      "company": "Robinhood",
+      "title": "Senior Data Scientist, Brokerage",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4502261552/",
-      "date_posted": "2026-12-14",
+      "url": "https://www.linkedin.com/jobs/view/4503129472/",
+      "date_posted": "2026-12-21",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Wintrust Financial Corporation",
-      "title": "Strategy Business Analyst - WLF",
-      "location": "Rosemont, IL",
-      "url": "https://www.linkedin.com/jobs/view/4500342529/",
-      "date_posted": "2026-12-14",
+      "company": "Microsoft",
+      "title": "Data Scientist II, M365 Copilot",
+      "location": "Redmond, WA",
+      "url": "https://www.linkedin.com/jobs/view/4472278495/",
+      "date_posted": "2026-12-21",
       "salary": "",
       "ats": "LinkedIn"
     },
     {
-      "company": "Capital One",
-      "title": "Senior Business Analyst- PULSE - Global Payment Network",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4468866527/",
-      "date_posted": "2026-12-13",
-      "salary": "",
-      "ats": "LinkedIn"
-    },
-    {
-      "company": "Amazon",
-      "title": "Data Scientist, Central Data Engineering and Analytics, NA Stores",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4501789507/",
-      "date_posted": "2026-12-13",
+      "company": "Reddit, Inc.",
+      "title": "Senior Data Scientist, Ads",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4453645190/",
+      "date_posted": "2026-12-21",
       "salary": "",
       "ats": "LinkedIn"
     }
